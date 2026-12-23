@@ -25,7 +25,7 @@ This is a solution to the [Interactive comments section challenge on Frontend Me
 ### Links
 
 - Solution URL: [Github](https://github.com/Vera-poms/interactive-comments-section)
-- Live Site URL: [Live site](https://interactivecommentsverapoms.netlify.app
+- Live Site URL: [Live site](https://vera-poms.github.io/interactive-comments-section/
 )
 
 ## My process
@@ -54,5 +54,5 @@ I would like to do the dark mode for the version this already created one.
 
 ## Author
 
-- Website - [Vera Ama Pomaa](https://interactivecommentsverapoms.netlify.app/)
+- Website - [Vera Ama Pomaa](https://vera-poms.github.io/interactive-comments-section/)
 - Frontend Mentor - [@vera-poms](https://www.frontendmentor.io/profile/vera-poms)
